@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio </title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="script.js">
+</head>
+<body>
+    <header>
+        <h1> <span>Christina</span> TOSSOU</h1>
+
+        <nav>
+            <ul class="menu-right"
+> <li> <a href="index.html"> Acceuil<span></span></a></li>
+                <li> <a href="a propos.html">À propos</a></li>
+                <li><a href="projets.html">Projets</a> </li>
+                <li><a href="compétences.html">Compétences</a></li>
+               <li> <a href="contact.html">Contact</a></li>
+            </ul>
+
+
+        </nav>
+    </header>
+    <section class="acceuil text">
+        <div class="acceuil">
+            <h2>Salut, </h2>
+            <p>Je suis<strong> Christina Tossou</strong>. Entre pédagogie, projets numériques et initiatives culturelles, je vous fait découvrir mon parcours, mes réalisations et ce qui m’inspire au quotidien.</p>
+            <button> <a href="projets.html">Voir mes projets</a></button> 
+        </div>
+        
+    </section>
+    <section class="photo"><div class="photo"><img src="photo1.jpg" alt="photo acceuil"></div>
+    </section>
+
+
+
+
+    
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio </title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="script.js">
+    
+</head>
+<body>
+    <header>
+        <h1> <span>Christina</span> TOSSOU</h1>
+
+        <nav>
+            <ul class="menu-right">
+                <li> <a href="index.html">Acceuil<span></span></a></li>
+                <li> <a href="a propos.html">À propos</a></li>
+                <li><a href="projets.html">Projets</a> </li>
+                <li><a href="compétences.html">Compétences</a></li>
+               <li> <a href="contact.html">Contact</a></li>
+            </ul>
+
+
+        </nav>
+    </header>
+    <section id="projets">
+    <h2>Mes Projets</h2>
+
+    <div class="projets-container" class="fade-in">
+
+        <div class="projet-card">
+            <p>chaîne Youtube <br>
+                pour l´apprentissage de la langue allemande.</p>
+
+            <p class="tags">#html, #css, #js</p>
+
+            <a href="https://www.youtube.com/channel/UCBMwdOgBYJQTREBjYHKA7QQ?sub_confirmation=1">Voir</a>
+        </div>
+
+        <div class="projet-card">
+            <p>mini site web <br>
+                qui utilise les bases du language html et css.</p>
+
+            <p class="tags">#html, #css, #js</p>
+
+            <a href="Projet 2 Langage Css .zip">Voir</a>
+        </div>
+
+        <div class="projet-card">
+            <p> mini-site web de calcul <br>
+                qui utilise html , JavaScript et css.</p>
+
+            <p class="tags">#html, #css, #js</p>
+
+            <a href="projet 3 Javascript.zip">Voir</a>
+        </div>
+
+    </div>
+</section>
+
+
+
+
+    
+</body>
+</html>
+
+
+const form = document.getElementById('contactForm');
+const formMessage = document.getElementById('formMessage');
+
+form.addEventListener('submit', function (event) {
+    event.preventDefault();
+
+    const name = document.getElementById('name').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const message = document.getElementById('message').value.trim();
+
+    if (name === "" || email === "" || message === "") {
+        formMessage.style.color = "red";
+        formMessage.textContent = "Veuillez remplir tous les champs.";
+    } else {
+        formMessage.style.color = "green";
+        formMessage.textContent = "Message envoyé !";
+    }
+});
+const links = document.querySelectorAll("a");
+
+links.forEach(link => {
+    link.addEventListener("click", (e) => {
+        if (link.href.includes("#")) return; 
+
+        e.preventDefault();
+        document.body.style.opacity = "0";
+
+        setTimeout(() => {
+            window.location.href = link.href;
+        }, 300); 
+    });
+});
+
+const fadeElements = document.querySelectorAll('.fade-in');
+
+fadeElements.forEach(el => {
+    setTimeout(() => {
+        el.classList.add("visible");
+    }, 200);
+});
+
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio </title>
+    <link rel="stylesheet" href="index.css"> 
+<link rel="stylesheet" href="script.js">
+</head>
+<body>
+    <header>
+        <h1> <span>Christina</span> TOSSOU</h1>
+
+        <nav>
+            <ul class="menu-right">
+                <li> <a href="index.html">Acceuil<span></span></a></li>
+                <li> <a href="a propos.html">À propos</a></li>
+                <li><a href="projets.html">Projets</a> </li>
+                <li><a href="compétences.html">Compétences</a></li>
+               <li> <a href="contact.html">Contact</a></li>
+            </ul>
+
+
+        </nav>
+    </header>
+    <section class="a propos">
+        <div class=" propos">
+            <h2>À propos</h2>
+            <p>Passionnée par l’enseignement et désireuse d’apporter une touche particulière à la pédagogie à travers le digital, j'aime bien qualifier mon parcours de « Péda-Tech ».
+            Je suis <strong>Christina Tossou</strong>, diplômée en germanistique (études de la langue et de la culture germanophone). J’ai travaillé au sein du Goethe-Institut dans le domaine de la documentation, et j'ai aussi exercé en tant que professeure d’allemand en freelance.
+            Suite au constat des préjugés portés sur la langue et dans l’optique d’offrir à tous un environnement d’apprentissage ludique et stimulant, j'ai créé une chaîne YouTube dédiée à l'apprentissage de la langue allemande afin d’apporter ma part d’innovation dans l’enseignement et l’apprentissage des langues étrangères.
+            </p>
+           
+<p>En outre, mes engagements communautaires et para-académiques, notamment au sein du club d’allemand de l’Université FHB de Cocody et dans ma communauté religieuse, ont constitué l’une des bases solides de mes soft skills et hard skills.Aujourd’hui, je suis <strong>assistante de langue française</strong> en Allemagne et, en tant qu’ambassadrice de cette langue  et de ma culture, je prends plaisir à partager mon savoir avec un nouveau groupe de personnes tout en apprenant d'elles.
+Des objectifs, j'en ai tellement, mais celui qui me tient le plus à cœur est de pouvoir allier <strong>technologie, éducation et culture</strong>, trois domaines parmi les plus importants de notre société.
+                <strong> Développeuse web</strong> en devenir, je crois au potentiel de la jeunesse africaine et je suis bien convaincue de l'importance pour nous, en tant que jeunes, de s'intéresser davantage au numérique. 
+               Tu as une idée, un projet de création de site ? Permets-moi de les concrétiser !</p>
+<img src="photo3.jpg" alt=""> 
+               
+        </div>
+
+        
+    </section>
+    <section class="cv">
+            <a href="cv.pdf" class="btn-cv">Téléchager mon CV</a>
+
+             </section> 
+   
+
+
+
+    
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compétences</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="script.js">
+</head>
+<body>
+<header>
+        <h1> <span>Christina</span> TOSSOU</h1>
+
+        <nav>
+            <ul class="menu-right">
+                <li> <a href="index.html"> Acceuil<span></span></a></li>
+                <li> <a href="a propos.html">À propos</a></li>
+                <li><a href="projets.html">Projets</a> </li>
+                <li><a href="compétences.html">Compétences</a></li>
+               <li> <a href="contact.html">Contact</a></li>
+            </ul>
+
+
+        </nav>
+    </header>
+
+    <section id="competences">
+    <h2>Compétences</h2>
+
+    <div class="skills-container">
+
+        <div class="soft-skills">
+            <h3>Soft Skills</h3>
+
+            <div class="skill">
+                <p>Pédagogie & communication</p>
+                <div class="bar"><div class="progress" style="width: 85%;"></div></div>
+            </div>
+
+            <div class="skill">
+                <p>Sens de l’organisation</p>
+                <div class="bar"><div class="progress" style="width: 90%;"></div></div>
+            </div>
+
+            <div class="skill">
+                <p>Leadership</p>
+                <div class="bar"><div class="progress" style="width: 85%;"></div></div>
+            </div>
+
+            <div class="skill">
+                <p>Travail en équipe</p>
+                <div class="bar"><div class="progress" style="width: 80%;"></div></div>
+            </div>
+        </div>
+
+        <div class="hard-skills">
+            <h3>Hard Skills</h3>
+
+            <div class="skill">
+                <p>HTML/CSS et JavaScript</p>
+                <div class="bar"><div class="progress" style="width: 65%;"></div></div>
+            </div>
+
+            <div class="skill">
+                <p>MS Office</p>
+                <div class="bar"><div class="progress" style="width: 75%;"></div></div>
+            </div>
+
+            <div class="skill">
+                <p>Moodle et ressources interactives</p>
+                <div class="bar"><div class="progress" style="width: 70%;"></div></div>
+            </div>
+
+            <div class="skill">
+                <p>Création de contenus : YouTube, BD, arts</p>
+                <div class="bar"><div class="progress" style="width: 75%;"></div></div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio </title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="script.js">
+</head>
+<body>
+    <header>
+        <h1> <span>Christina</span> TOSSOU</h1>
+
+        <nav>
+            <ul class="menu-right">
+                <li> <a href="index.html">Acceuil<span></span></a></li>
+                <li> <a href="a propos.html">À propos</a></li>
+                <li><a href="projets.html">Projets</a> </li>
+                <li><a href="compétences.html">Compétences</a></li>
+               <li> <a href="contact.html">Contact</a></li>
+            </ul>
+
+
+        </nav>
+    </header>
+
+    <section id="contact">
+    <h2>Contactez-moi</h2>
+    <p>Vous avez une idée ou un projet? </p>
+
+    <div class="contact-form">
+
+        <form>
+            <div class="two-inputs">
+                <input type="text" placeholder="Votre prénom">
+                <input type="text" placeholder="Votre nom">
+            </div>
+
+            <input type="email" placeholder="Votre email">
+
+            <textarea placeholder="Votre message..."></textarea>
+
+            <button type="submit">Envoyer le message</button>
+        </form>
+
+    </div>
+</section>
+
+   
+
+    
+</body>
+</html>
+
+body{
+    margin: 0;
+     transition: opacity 0.3s ease;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(0, 1, 53);
+    color: white;
+    padding: 30px 90px;
+    align-items: center;
+}
+ul{
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    
+}
+.menu-right a {
+    color: #f9f9f9;
+    font-size: 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+list-style: none;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+}
+.menu-right a:hover{
+ color: rgb(255, 110, 43);   
+}
+span{
+    color: rgb(255, 110, 43);
+}
+a{
+    text-decoration: none;
+    color: inherit;
+
+}
+.acceuil.text {
+    display: flex;                 
+    align-items: left;            
+    justify-content: space-between; 
+    padding: 30px 90px;  
+    font-size: 18px;           
+}
+
+.acceuil {
+    max-width: 80%;                 
+    display: flex;
+    flex-direction: column;         
+    gap: 40px; 
+   line-height: 1.7 ;                     
+}
+
+.acceuil p {
+    font-size: 22px;
+    color: #000000;
+    font-size: 30px;
+    text-align: left;
+}
+.acceuil strong{
+    font-size: 32px;
+   color: rgb(250, 84, 8);
+   font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.acceuil h2{
+     gap: 5px;
+   color: rgb(250, 84, 8);
+    font-size: 35px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-bottom: 0px;
+
+}
+   
+
+
+.acceuil button {
+    padding: 15px 20px;
+    background-color: rgb(0, 1, 53);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 20px;
+    max-width: 35%;
+}
+
+.acceuil button:hover {
+     background-color: rgb(250, 84, 8);
+}
+
+
+.photo { 
+
+    display: flex;
+    justify-content: flex-end; 
+    padding: 20px;
+}
+.photo img {
+    margin-top: -400px;
+    width: 250px;
+    height: 250px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+
+@media(max-width: 768px) {
+    .acceuil.text {
+        flex-direction: column; 
+        text-align: center;
+    }
+
+    .acceuil {
+        max-width: 100%;
+    }
+
+    .photo img {
+        margin-top: 20px;
+        width: 180px;
+    }
+}
+
+section h2 {
+     font-size: 32px;
+   color: rgb(250, 84, 8);
+   font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+section p {
+    text-align: center;
+    color: #2b2828;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.skills-container h3 {
+    text-align: left;
+}
+
+.skill {
+    margin-bottom: 20px;
+    width: 250px;
+}
+
+.bar {
+    width: 100%;
+    height: 6px;
+    background-color: #e1e1e1;
+    border-radius: 5px;
+}
+
+.progress {
+    height: 100%;
+    background-color: rgb(0, 1, 53);
+    border-radius: 5px;
+}
+
+.contact-form {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+    background-color: rgb(0, 1, 53);
+    margin-bottom:50px
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.two-inputs {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    background-color: rgb(0, 1, 53);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+      background-color: rgb(250, 84, 8);
+}
+
+.propos{
+    font-size: 18px;
+   color: rgb(0, 0, 0);
+   font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: left;
+    margin-bottom: 10px;
+     max-width: 83%;                 
+    display: flex;
+    flex-direction: column;         
+    gap: 9px; 
+   line-height: 1.3; 
+   justify-content: 1000px;
+}
+.propos h2{
+    text-align: center;
+}
+.propos strong{
+     color: rgb(250, 84, 8);
+        font-size: 19px;
+
+}
+
+
+ .cv a {
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+     background-color: rgb(0, 1, 53);
+    color: white;
+    padding: 12px 20px;
+border-radius: 10px;
+cursor: pointer;
+max-width: 45%; 
+margin: 10px;
+margin-bottom: 100px;} 
+    
+
+ .cv a:hover { 
+    background-color: rgb(250, 84, 8);
+   }
+
+   
+.propos img{
+     display: flex;
+     width: 250px;           
+    height: 250px;          
+    border-radius: 50%;     
+    border: 4px solid orange; 
+          justify-content: 10px;
+     }
+    
+
+
+#projets {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#projets h2 {
+    color: rgb(250, 84, 8);
+    margin-bottom: 40px;
+}
+
+.projets-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.projet-card {
+    width: 280px;
+    background-color: #f6f6f6;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.projet-card p {
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.projet-card .tags {
+    color: rgb(110, 106, 106);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.projet-card a {
+    display: inline-block;
+    background-color: rgb(0, 1, 53);
+    color: white;
+    padding: 10px 30px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.projet-card a:hover {
+    opacity: 0.8;
+    background-color: rgb(0, 1, 53);
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: 0.6s;
+}
+
+.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
